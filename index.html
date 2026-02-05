@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Valentine 💖</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+  text-align: center;
+  color: #fff;
+}
+.container {
+  padding: 30px;
+}
+h1 {
+  font-size: 32px;
+}
+.teddies {
+  font-size: 50px;
+}
+button {
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 25px;
+  margin: 15px;
+  cursor: pointer;
+}
+.yes {
+  background: #ff3366;
+  color: white;
+}
+.no {
+  background: #555;
+  color: white;
+}
+.card {
+  background: rgba(255,255,255,0.2);
+  padding: 20px;
+  margin: 15px;
+  border-radius: 20px;
+}
+.hidden {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+<div class="container" id="start">
+  <div class="teddies">🧸💖🧸</div>
+  <h1>Hey My Cutest Girl 💕</h1>
+  <p>Will you be my Valentine? 🌹</p>
+  <button class="yes" onclick="yesClick()">YES ❤️</button>
+  <button class="no" onclick="noClick()">NO 🙈</button>
+</div>
+
+<div class="container hidden" id="noMsg">
+  <h1>Arey suno na 🥺</h1>
+  <p>
+    Agar tum NO bol bhi do…  
+    phir bhi meri Valentine tum hi rahogi 💗  
+    kyunki dil pe control sirf tumhara hai 😌
+  </p>
+  <button class="yes" onclick="yesClick()">Achha thik hai YES ❤️</button>
+</div>
+
+<div class="container hidden" id="yesMsg">
+  <h1>Yayyyy 🎉💖</h1>
+  <p>Meri Valentine banne ke liye thank you 😘</p>
+
+  <div class="card">🧸 <br><b>Teddy Hug</b><br>Jab bhi miss karo, ye hug samajh lena 🤗</div>
+  <div class="card">🍫 <br><b>Sweet Chocolate</b><br>Bilkul tumhari smile jaisi 😍</div>
+  <div class="card">💌 <br><b>Love Letter</b><br>
+    Tum meri aadat nahi,  
+    meri zarurat ban chuki ho 💖<br>
+    Happy Valentine’s Day My Love 🌹
+  </div>
+
+  <h2>Forever Yours ❤️</h2>
+</div>
+
+<script>
+function yesClick() {
+  document.getElementById("start").classList.add("hidden");
+  document.getElementById("noMsg").classList.add("hidden");
+  document.getElementById("yesMsg").classList.remove("hidden");
+}
+function noClick() {
+  document.getElementById("start").classList.add("hidden");
+  document.getElementById("noMsg").classList.remove("hidden");
+}
+</script>
+</body>
+</html>
